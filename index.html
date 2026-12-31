@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eee5d5">
-<title>Our Little Archive — a tiny collection of lovely things</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#2a0715">
+<title>A Little Something for You ♡</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
 <style>
@@ -37,15 +37,60 @@ body.locked{overflow:hidden}.hero{display:none}
 .music-control{position:fixed;right:18px;bottom:18px;z-index:15;border:1px solid #ffffff90;background:#f8f2e8cc;color:#654f4c;backdrop-filter:blur(14px);border-radius:99px;padding:11px 15px;font:600 10px 'DM Sans';letter-spacing:.1em;cursor:pointer;box-shadow:0 8px 25px #342b2920}
 .music-control span{margin-right:6px}
 @media(max-width:600px){.intro-card h1{font-size:clamp(3rem,15vw,5rem)}.music-control{right:12px;bottom:12px}}
+
+/* BURGUNDY GLASS CINEMA */
+:root{--paper:#210610;--ink:#fff1f1;--muted:#d0aeb8;--rose:#f0a9bb;--line:#ffffff22;--cream:#fff5f6;--shadow:0 24px 70px #09010888}
+html{background:#210610}
+body{background:radial-gradient(ellipse at 50% 0%,#70213c 0%,#3b0b20 38%,#18040e 100%);color:#fff1f1;min-height:100vh}
+body:before{opacity:.11;mix-blend-mode:screen}
+.top{border-bottom:1px solid #ffffff20;background:#300b1c70;backdrop-filter:blur(18px);color:#fce8ee}
+.stamp,.overline,.eyebrow,.side-note,.scribble{color:#f1a9bb}
+.intro-screen{background:radial-gradient(ellipse at 50% 40%,#742641 0%,#3c0b20 52%,#17040d 100%);color:#fff4f5;overflow:hidden}
+.intro-screen:before,.intro-screen:after{content:"";position:absolute;border:1px solid #ffffff18;border-radius:50%;width:min(70vw,620px);aspect-ratio:1;box-shadow:0 0 90px #e67a9a16,inset 0 0 90px #e67a9a10;animation:orbFloat 9s ease-in-out infinite alternate}
+.intro-screen:after{width:min(92vw,820px);animation-delay:-4s;opacity:.5}
+.intro-card{position:relative;z-index:2;padding:clamp(28px,5vw,55px);border:1px solid #ffffff2c;border-radius:28px;background:linear-gradient(135deg,#ffffff1c,#ffffff08);box-shadow:0 28px 90px #10020b80,inset 0 1px #ffffff35;backdrop-filter:blur(24px) saturate(145%)}
+.intro-card .tiny-label{color:#f4b7c8}
+.intro-card h1{min-height:1em;color:#fff5f6;text-shadow:0 5px 30px #ffb4c633}
+.intro-card h1 em{color:#ffb2c7}
+.intro-card p{color:#f0d2db}
+.typing-caret{display:inline-block;width:2px;height:.82em;background:#ffc1d1;margin-left:5px;vertical-align:-.02em;animation:blink .75s steps(1) infinite}
+.open-button,.next-button,.button{border:1px solid #f3b3c7;background:linear-gradient(135deg,#a72e55,#6e1738);color:#fff7fa;border-radius:999px;box-shadow:0 10px 32px #08010866,inset 0 1px #ffffff35}
+.open-button:hover,.next-button:hover,.button:hover{background:linear-gradient(135deg,#c44770,#811d43)}
+.archive{background:linear-gradient(180deg,#2b0818d9,#18040edc);border:0;position:relative}
+.section{position:relative}
+.section-head h2,.note-copy h2,.timeline-chapter h2,.end h2{color:#fff3f5}
+.grid{gap:clamp(16px,3vw,30px)}
+.polaroid{background:linear-gradient(145deg,#ffffff22,#ffffff09);border:1px solid #ffffff35;border-radius:18px;padding:10px 10px 17px;box-shadow:0 18px 55px #08010855,inset 0 1px #ffffff30;backdrop-filter:blur(18px) saturate(135%);transform:rotate(var(--tilt));cursor:default;overflow:hidden}
+.polaroid:before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,#ffffff18,transparent 36%,#f3a7bd0c);pointer-events:none;z-index:2}
+.polaroid:hover{transform:rotate(0) translateY(-5px);box-shadow:0 24px 65px #08010877,inset 0 1px #ffffff40}
+.photo{border-radius:11px;aspect-ratio:4/4.4}
+.caption{color:#fff0f3}.date{color:#e4bdc9}
+.note-area{gap:clamp(28px,5vw,60px)}
+.letter-paper{background:linear-gradient(145deg,#ffffff24,#ffffff0b);border:1px solid #ffffff3a;border-radius:20px;color:#fff0f3;box-shadow:0 25px 70px #08010866,inset 0 1px #ffffff35;backdrop-filter:blur(24px)}
+.letter-paper:before{border-color:#ffffff20;border-radius:12px}
+.letter-paper p{color:#fff0f3}.letter-paper .signature,.note-copy .hand{color:#ffb4c8}
+.note-copy p,.event p,.end p{color:#e3c4ce}
+.timeline{border-color:#ffffff2c}.event{border-color:#ffffff20}.event time{color:#f2a9bd}
+.end{background:linear-gradient(145deg,#6c1837cc,#2a0718ed);border-top:1px solid #ffffff26;overflow:hidden}
+.end:before{content:"";position:absolute;inset:18px;border:1px solid #ffffff24;border-radius:28px;pointer-events:none}
+.end h2 em{color:#ffb2c7}
+.modal-card{background:#3b0b20;color:#fff0f3;border:1px solid #ffffff30;border-radius:20px;backdrop-filter:blur(24px)}
+.modal-card p{color:#e3c4ce}
+.music-control{background:#ffffff18;border:1px solid #ffffff3c;color:#fff0f3;box-shadow:0 12px 35px #08010866;backdrop-filter:blur(22px)}
+.chapter-cta p{color:#efb4c4}
+.shatter-layer{perspective:1000px}
+.shard{background:linear-gradient(135deg,#fff9fc55,#e4a6bc44 42%,#ffffff16);border:1px solid #fff8ff9c;backdrop-filter:blur(5px);box-shadow:inset 0 0 30px #ffffff55,0 0 18px #f5b7ca30}
+@keyframes blink{50%{opacity:0}}@keyframes orbFloat{to{transform:scale(1.08) translate(2%, -2%)}}
+@media(max-width:700px){.intro-card{border-radius:22px}.polaroid{transform:none}}
 </style></head>
 <body class="locked">
-<div class="intro-screen" id="introScreen"><div class="intro-card"><div class="tiny-label">a tiny little surprise · 2027</div><h1>Hey, <em>you.</em></h1><p>I made a little something. Nothing big… just a small reason to smile. ♡</p><button class="open-button" id="openArchive">Open your little surprise ✧</button></div></div>
+<div class="intro-screen" id="introScreen"><div class="intro-card"><div class="tiny-label">a tiny little surprise · 2027</div><h1><span id="typedGreeting"></span><i class="typing-caret"></i></h1><p>I made a little something. Nothing big… just a small reason to smile. ♡</p><button class="open-button" id="openArchive">Open your little surprise ✧</button></div></div>
 <div class="shatter-layer" id="shatterLayer" aria-hidden="true"></div>
 <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
 <button class="music-control" id="musicToggle" type="button"><span>♫</span> Music off</button>
 <nav class="top"><div class="brand">THE LITTLE ARCHIVE <span style="color:var(--rose)">✳</span></div><div class="stamp">kept with care ♡</div></nav>
 <header class="hero"><div class="sun"></div><div class="tape"></div><div class="hero-inner"><div class="overline">a collection of little lovely things · vol. 01</div><h1>Some things<br>are worth <em>keeping.</em></h1><p>A tiny corner of the internet for the little things that make a day softer, a smile easier, and a moment worth remembering.</p><div class="scribble">made just because ✿</div></div></header>
-<section class="section archive" id="galleryChapter"><div class="inner"><div class="section-head"><div><div class="eyebrow">01 / the gallery</div><h2>Little pieces of lovely.</h2></div><div class="side-note">tap a picture…</div></div>
+<section class="section archive" id="galleryChapter"><div class="inner"><div class="section-head"><div><div class="eyebrow">01 / the gallery</div><h2>Little pieces of lovely.</h2></div><div class="side-note">a few moments, kept here ♡</div></div>
 <div class="grid">
 <article class="polaroid" style="--tilt:-2deg" data-title="A little sunshine" data-icon="☀️" data-note="For the days that need a little extra brightness. May you always find a reason to smile."><div class="photo" style="--photo:linear-gradient(145deg,#d9a76d,#f0d7a6 52%,#a66d55)"><span class="art">☀️</span><span class="tiny">golden hour thoughts</span></div><div class="caption">A little sunshine</div><div class="date">file no. 001 · good days</div></article>
 <article class="polaroid" style="--tilt:2deg" data-title="Soft evenings" data-icon="🌙" data-note="A quiet sky, a favourite song, and absolutely nowhere you need to rush to."><div class="photo" style="--photo:linear-gradient(145deg,#39445e,#8790a0 55%,#d5a18e)"><span class="art">🌙</span><span class="tiny">slow down, breathe</span></div><div class="caption">Soft evenings</div><div class="date">file no. 002 · little pauses</div></article>
@@ -56,24 +101,35 @@ body.locked{overflow:hidden}.hero{display:none}
 </div><div class="chapter-cta"><p>There is one more little thing…</p><button class="next-button" id="openLetter">Turn the page ✧</button></div></div></section>
 <section class="section letter-chapter" id="letterChapter"><div class="inner note-area"><div class="letter-paper"><p>Dear you,</p><p>I hope you never run out of reasons to laugh, songs to replay, places to discover, or people who make you feel appreciated.</p><p>And I hope this little page makes you smile, even if just for a moment.</p><p class="signature">— someone cheering for you ♡</p></div><div class="note-copy"><div class="eyebrow">02 / a note tucked inside</div><h2 style="font:500 clamp(2.3rem,5vw,3.5rem)/1.08 'Playfair Display';margin:15px 0">Not a grand gesture.<br><em style="color:var(--rose)">Just a small one.</em></h2><p>Because getting to know someone can be a lovely thing. No big declarations, no pressure, no expectations hidden between the lines. Just a little effort, a little thought, and a reason to smile.</p><div class="hand">P.S. You made it to the handwritten bit. :)</div></div></div></section>
 <section class="section timeline-chapter" id="timelineChapter" style="padding-top:25px"><div class="inner"><div class="eyebrow">03 / the next pages</div><h2 style="font:500 clamp(2.2rem,5vw,3.5rem) 'Playfair Display';margin:12px 0">Still unwritten. <em style="color:var(--rose)">Thankfully.</em></h2><div class="timeline"><div class="event"><time>PAGE 01</time><p>A fresh calendar, a clean page, and a whole lot of possibilities.</p></div><div class="event"><time>PAGE 02</time><p>New songs to discover, random laughs to collect, and little adventures waiting around the corner.</p></div><div class="event"><time>PAGE 03</time><p>Maybe a few more conversations that make time disappear. Let's see where the story goes.</p></div></div></div></section>
-<section class="end" id="endingChapter"><div class="eyebrow">the last page · for now</div><h2>Keep being<br><em>wonderfully you.</em></h2><p>Wishing you a year full of soft mornings, loud laughs,<br>unexpected magic, and everything good.</p><button class="button" id="wish">Seal this little note ✳</button></section>
+<section class="end" id="endingChapter"><div class="eyebrow">a brand new chapter begins</div><h2>Happy New<br><em>Year 2027!</em></h2><p>May this year bring you the kind of happiness that sneaks up on you,<br>beautiful surprises, good health, big laughs and countless little reasons to smile.</p><div class="scribble">Here's to a lovely year ahead ♡</div><button class="button" id="wish">Make a little wish ✧</button></section>
 <footer>AN UNOFFICIAL COLLECTION OF LITTLE LOVELY THINGS · MADE WITH CARE</footer>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="modal-card"><button class="close" id="close" aria-label="Close">×</button><div class="big" id="mi">✿</div><div class="eyebrow">a little note from the archive</div><h3 id="mt">A little sunshine</h3><p id="mp"></p><div class="hand">filed under: things worth smiling about ♡</div></div></div>
 <script>
 
 const intro=document.getElementById('introScreen'),gallery=document.getElementById('galleryChapter'),letter=document.getElementById('letterChapter'),timeline=document.getElementById('timelineChapter'),ending=document.getElementById('endingChapter'),shatter=document.getElementById('shatterLayer'),music=document.getElementById('bgMusic'),musicToggle=document.getElementById('musicToggle');
+
+const typedGreeting=document.getElementById('typedGreeting');
+const greetingText='Hey, you.';
+let typeIndex=0;
+function typeGreeting(){if(typeIndex<greetingText.length){typedGreeting.textContent+=greetingText.charAt(typeIndex++);setTimeout(typeGreeting,125)}}
+setTimeout(typeGreeting,650);
 function glassTransition(done){
  shatter.innerHTML='';
- for(let i=0;i<25;i++){
-  const s=document.createElement('i');s.className='shard';const cols=5,rows=5,x=i%cols,y=Math.floor(i/cols),w=100/cols,h=100/rows;
-  s.style.left=(x*w)+'%';s.style.top=(y*h)+'%';s.style.width=(w+.5)+'%';s.style.height=(h+.5)+'%';
-  s.style.clipPath='polygon(0 0, '+(75+Math.random()*25)+'% '+(Math.random()*18)+'%, 100% '+(65+Math.random()*35)+'%, '+(Math.random()*25)+'% 100%)';
-  s.style.setProperty('--dx',((Math.random()-.5)*115)+'vw');s.style.setProperty('--dy',((Math.random()-.5)*115)+'vh');s.style.setProperty('--rot',((Math.random()-.5)*100)+'deg');s.style.animationDelay=(Math.random()*.12)+'s';shatter.appendChild(s);
+ const pieces=34,cols=6,rows=6,cx=50,cy=50;
+ for(let i=0;i<pieces;i++){
+  const col=i%cols,row=Math.floor(i/cols),s=document.createElement('i');s.className='shard';
+  const x=col*(100/cols),y=row*(100/rows),w=100/cols,h=100/rows;
+  s.style.left=x+'%';s.style.top=y+'%';s.style.width=(w+0.5)+'%';s.style.height=(h+0.5)+'%';
+  const midX=x+w/2,midY=y+h/2,angle=Math.atan2(midY-cy,midX-cx),distance=48+Math.random()*28;
+  const dx=Math.cos(angle)*distance+(Math.random()-.5)*12,dy=Math.sin(angle)*distance+(Math.random()-.5)*12;
+  s.style.clipPath='polygon(0 0, '+(65+Math.random()*35)+'% '+(Math.random()*22)+'%, 100% '+(70+Math.random()*30)+'%, '+(Math.random()*25)+'% 100%)';
+  s.style.setProperty('--dx',dx+'vw');s.style.setProperty('--dy',dy+'vh');s.style.setProperty('--rot',((Math.random()-.5)*150)+'deg');
+  s.style.animationDelay=(Math.random()*.16)+'s';shatter.appendChild(s);
  }
- shatter.classList.add('active');setTimeout(()=>{shatter.classList.remove('active');shatter.innerHTML='';done()},900);
+ shatter.classList.add('active');setTimeout(()=>{shatter.classList.remove('active');shatter.innerHTML='';done()},1050);
 }
 document.getElementById('openArchive').addEventListener('click',()=>glassTransition(()=>{intro.classList.add('hidden');document.body.classList.remove('locked');gallery.classList.add('revealed');gallery.scrollIntoView({behavior:'smooth'});}));
 document.getElementById('openLetter').addEventListener('click',()=>{document.body.classList.add('locked');glassTransition(()=>{letter.classList.add('revealed');timeline.classList.add('revealed');ending.classList.add('revealed');document.body.classList.remove('locked');letter.scrollIntoView({behavior:'smooth'});});});
 musicToggle.addEventListener('click',async()=>{if(music.paused){try{await music.play();musicToggle.innerHTML='<span>♫</span> Music on'}catch(e){musicToggle.innerHTML='<span>♫</span> Add music.mp3'}}else{music.pause();musicToggle.innerHTML='<span>♫</span> Music off'}});
-const modal=document.getElementById('modal');document.querySelectorAll('.polaroid').forEach(card=>card.addEventListener('click',()=>{document.getElementById('mt').textContent=card.dataset.title;document.getElementById('mi').textContent=card.dataset.icon;document.getElementById('mp').textContent=card.dataset.note;modal.classList.add('open')}));function close(){modal.classList.remove('open')}document.getElementById('close').onclick=close;modal.addEventListener('click',e=>{if(e.target===modal)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.getElementById('wish').onclick=()=>{const b=document.getElementById('wish');b.textContent='A little wish sent your way ♡';b.disabled=true;for(let i=0;i<24;i++){const s=document.createElement('span');s.textContent=['✦','♡','✿'][i%3];s.style.cssText='position:fixed;left:'+Math.random()*100+'vw;top:-20px;color:#a9656c;font-size:'+(12+Math.random()*15)+'px;z-index:9;pointer-events:none;animation:drift '+(3+Math.random()*2)+'s linear forwards';document.body.appendChild(s);setTimeout(()=>s.remove(),5500)}};const st=document.createElement('style');st.textContent='@keyframes drift{to{transform:translateY(110vh) rotate(220deg);opacity:0}}';document.head.appendChild(st);
+const modal=document.getElementById('modal');function close(){modal.classList.remove('open')}document.getElementById('close').onclick=close;modal.addEventListener('click',e=>{if(e.target===modal)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.getElementById('wish').onclick=()=>{const b=document.getElementById('wish');b.textContent='A little wish sent your way ♡';b.disabled=true;for(let i=0;i<24;i++){const s=document.createElement('span');s.textContent=['✦','♡','✿'][i%3];s.style.cssText='position:fixed;left:'+Math.random()*100+'vw;top:-20px;color:#a9656c;font-size:'+(12+Math.random()*15)+'px;z-index:9;pointer-events:none;animation:drift '+(3+Math.random()*2)+'s linear forwards';document.body.appendChild(s);setTimeout(()=>s.remove(),5500)}};const st=document.createElement('style');st.textContent='@keyframes drift{to{transform:translateY(110vh) rotate(220deg);opacity:0}}';document.head.appendChild(st);
 </script></body></html>
